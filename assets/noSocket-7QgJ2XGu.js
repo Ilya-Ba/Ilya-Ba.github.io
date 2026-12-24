@@ -1,0 +1,1 @@
+const e={WebSockets:1},t={None:6};class n{withUrl=()=>this;withAutomaticReconnect=()=>this;configureLogging=()=>this;build=()=>({state:"Connected",on:()=>{},onreconnected:()=>{},onclose:()=>{},start:()=>Promise.resolve(),stop:()=>Promise.resolve()})}export{e as HttpTransportType,n as HubConnectionBuilder,t as LogLevel};

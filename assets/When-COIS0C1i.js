@@ -1,0 +1,1 @@
+import{j as a,y as e,W as s,aa as i}from"./app-jAcMyg4p.js";import{l as n,b as r}from"./auditApi-DizxxKfq.js";function c({instant:o}){return a.jsxs(e,{component:"span",sx:{display:"inline-flex",gap:1,whiteSpace:"nowrap",unicodeBidi:"isolate"},children:[a.jsx(s,{value:n(o)}),a.jsx(e,{component:"bdi",dir:"ltr",sx:{color:"text.secondary"},children:i(r(o))})]})}export{c as W};

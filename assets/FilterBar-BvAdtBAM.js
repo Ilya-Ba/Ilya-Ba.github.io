@@ -1,0 +1,1 @@
+import{j as a,y as r}from"./app-jAcMyg4p.js";function s({children:t}){return a.jsx(r,{sx:{display:"grid",gap:1.5,gridTemplateColumns:"repeat(auto-fit, minmax(min(100%, 210px), 1fr))",alignItems:"start",maxWidth:1120},children:t})}export{s as F};
