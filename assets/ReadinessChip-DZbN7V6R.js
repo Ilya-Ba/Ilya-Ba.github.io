@@ -1,1 +1,0 @@
-import{g as o,j as t,X as i,an as R,av as n}from"./app-jAcMyg4p.js";const l={[n.OR]:"valid",[n.NORM]:"blocked",[n.NORS]:"blocked"};function c({status:s}){const{t:a}=o(),e=R[s];return t.jsx(i,{tone:l[s]??"pending",label:a(e||"common.unknown")})}export{c as R};

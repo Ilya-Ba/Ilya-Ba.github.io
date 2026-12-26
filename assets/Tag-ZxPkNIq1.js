@@ -1,0 +1,1 @@
+import{j as r}from"./vendor-DoiRjiEZ.js";import{B as o}from"./badge-BviGiNhE.js";function n({label:a}){return r.jsx(o,{variant:"secondary",className:"px-2 py-0.5 leading-5 font-semibold",children:a})}export{n as T};

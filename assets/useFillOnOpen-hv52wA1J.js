@@ -1,0 +1,1 @@
+import{r as t}from"./vendor-DoiRjiEZ.js";function E(s,e,n,f){const i=t.useEffectEvent(n);t.useEffect(()=>{s&&i()},[s]);const o=t.useEffectEvent(f),u=e?`${e.id}:${e.rowVersion}`:null;t.useEffect(()=>{s&&o()},[s,u])}export{E as u};

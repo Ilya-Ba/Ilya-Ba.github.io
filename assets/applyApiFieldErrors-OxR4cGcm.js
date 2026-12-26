@@ -1,0 +1,1 @@
+import{i as a}from"./app-tKMbmpLm.js";function f(e,i,t,p={}){if(!a(e)||!e.hasFieldErrors)return[];const n=e.errorCode?p[e.errorCode]:void 0,s=[];for(const r of t){const o=e.errorsFor(r);o.length>0&&(i(r,{type:"server",message:n??o[0]}),s.push(r))}return s}export{f as a};

@@ -1,0 +1,1 @@
+import{x as n,j as r}from"./vendor-DoiRjiEZ.js";import{j as a,C as l,k as c}from"./app-tKMbmpLm.js";function m({error:t,onRetry:o,children:e,...s}){const{t:i}=n();return r.jsxs(a,{severity:"error",role:"alert",action:o&&r.jsx(c,{color:"inherit",size:"small",onClick:o,children:i("errors.retry")}),...s,children:[e,r.jsx(l,{error:t})]})}export{m as Q};

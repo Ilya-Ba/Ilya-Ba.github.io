@@ -1,0 +1,1 @@
+import{x as a,j as e}from"./vendor-DoiRjiEZ.js";import{S as i}from"./StatusChip-nEoCN1-W.js";import{a as r,R as o}from"./aircraftTypes-Cj9BAQnG.js";const R={[o.OR]:"valid",[o.NORM]:"blocked",[o.NORS]:"blocked"};function E({status:n}){const{t:s}=a(),t=r[n];return e.jsx(i,{tone:R[n]??"pending",label:s(t||"common.unknown")})}export{E as R};
