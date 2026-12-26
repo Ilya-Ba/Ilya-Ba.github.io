@@ -1,0 +1,1 @@
+import{M as r}from"./app-BJ153bIA.js";function f(o,t,m){const s={};for(const[e,a]of Object.entries(t.messageParams??{}))e.endsWith("Date")?s[e]=m(a):e==="amount"||e==="paidAmount"?s[e]=`⁦${r(Number(a))}⁩`:s[e]=`⁦${a}⁩`;return o(t.messageKey,s)}export{f as a};

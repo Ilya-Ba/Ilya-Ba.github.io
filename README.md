@@ -3,7 +3,8 @@
 **Open it: <https://ilya-ba.github.io/>**
 
 A Persian, right-to-left web application for the insurance desk of an airline. This is a preview that runs
-entirely in the browser with fictitious data. No sign-in is needed.
+entirely in the browser with fictitious data. It opens at the sign-in
+screen; ask the owner for the sample account.
 
 - Every screen opens, and lists can be searched, sorted and filtered.
 - You can check a flight's cover, send a message, work through the follow-up board and download sample reports.
